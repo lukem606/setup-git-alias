@@ -1,4 +1,5 @@
 # setup-git-alias
+
 A bash script that sets up some git aliases that I use regularly
 
 ```
@@ -16,6 +17,10 @@ git config --global alias.fp "fetch --prune"
 git config --global alias.rs "restore --staged"
 git config --global alias.psu "push -u origin HEAD"
 git config --global alias.sm "stash -m"
+
+# Logging
+git config --global alias.ss "status --short"
+git config --global alias.lol "log --oneline"
 
 # Alias management
 git config --global alias.ls-alias "config --get-regexp ^alias"
